@@ -1,0 +1,5 @@
+level,matching,precision_percent,recall_percent,f0_5_percent,f1_percent,f2_percent
+1,strict,38.64,34,37.61,36.17,34.84
+1,relaxed,44.32,39,43.14,41.49,39.96
+2,strict,83,83,83,83,83
+2,relaxed,86,86,86,86,86

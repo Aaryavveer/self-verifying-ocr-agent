@@ -1,0 +1,12 @@
+google-genai
+pydantic
+kagglehub
+tqdm
+pandas
+matplotlib
+Pillow
+pytesseract
+plotly
+opentelemetry-api
+opentelemetry-sdk
+python-docx

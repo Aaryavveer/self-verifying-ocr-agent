@@ -1,0 +1,2 @@
+Total receipts,Successful receipts,Failed receipts,Average seconds/page,Average model rounds/page,Average tool calls/page,Initial benchmark seconds,Recovery seconds,Recovery API attempts,Recovery rate limit errors
+50,50,0,16.640803050272208,3.88,5.78,227.0590958595276,693.3015246029963,138,0

@@ -37,26 +37,29 @@ Dataset: [SROIE Dataset v2](https://www.kaggle.com/datasets/urbikn/sroie-dataset
 - Address
 - Total amount
 
-## Technology Stack
+## Tech Stack
 
-**Currently implemented:**
-
-- Python
-- Tesseract OCR
-- Pillow
-- Regular Expressions
-- Pandas
-- RapidFuzz
-- Matplotlib
-- Google Colab
-
-**Planned:**
-
-- Gemini Vision API
-- Groq API
-- OpenCV
-- Agent tool calling
-- ParseBench
+| Category | Technologies |
+|---|---|
+| Programming Language | Python 3 |
+| Development Environment | Google Colab, Jupyter Notebook |
+| OCR Engine | Tesseract OCR, PyTesseract |
+| Vision AI | Gemini 3.5 Flash-Lite |
+| AI Integration | Google GenAI SDK |
+| Agentic AI | Native Function Calling, Autonomous Tool Selection |
+| Image Processing | Pillow (PIL) |
+| Data Processing | Pandas, NumPy |
+| Structured Output | Pydantic, JSON |
+| Text Normalization | Regular Expressions, Unicode Normalization |
+| Fuzzy Matching | RapidFuzz (Levels 1 and 2) |
+| Agent Observability | OpenTelemetry |
+| Decision Tracing | Structured Decision Recording, Custom Event Logging |
+| Data Visualization | Matplotlib, Plotly |
+| Report Generation | python-docx |
+| Dataset | SROIE 2019, KaggleHub |
+| Evaluation | Precision, Recall, F1, Field-Level Accuracy |
+| Credential Management | Google Colab Secrets |
+| Version Control | Git, GitHub, GitHub Desktop |
 
 ## Benchmark Results
 

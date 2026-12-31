@@ -62,13 +62,17 @@ Dataset: [SROIE Dataset v2](https://www.kaggle.com/datasets/urbikn/sroie-dataset
 
 | Metric | Level 1 | Level 2 | Level 3 | Level 4 |
 |---|---:|---:|---:|---:|
-| Normalized Exact-Match F1 | 36.17% | — | — | — |
-| Relaxed F1 | 41.49% | — | — | — |
-| API Calls/Page | 0 | — | — | — |
-| Seconds/Page | 2.3035 | — | — | — |
+| Normalized Exact-Match F1 | 36.17% | 83.00% | 91.00% | — |
+| Relaxed F1 | 41.49% | 86.00% | N/A | — |
+| API Calls/Page* | 0 | 1.00 | 3.88 | — |
+| Seconds/Page | 2.3035 | 3.9978 | 16.64 | — |
 | Human Review Rate | N/A | N/A | N/A | — |
 
-Relaxed matching is applied only to company names and addresses using a 90% string similarity threshold. Dates and financial amounts require exact matches after normalization.
+Relaxed matching is applied only in Levels 1 and 2 to company names and addresses using a 90% similarity threshold. Level 3 uses revised normalized exact matching without fuzzy matching.
+
+Under identical revised normalization rules, Level 2 achieves 90% F1 and Level 3 achieves 91% F1.
+
+*API calls/page represents successful model rounds, excluding failed attempts. Processing times exclude the complete cost of initial failed runs and recovery. The experimental decision-tracing run is excluded from benchmark results.
 
 ## Key Observations
 

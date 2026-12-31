@@ -17,8 +17,8 @@ Image → OCR → Extract → Validate → Retry or Escalate → Evaluate
 | Level | Approach | Status |
 |---|---|---|
 | 1 | Traditional OCR and rule-based extraction | Completed |
-| 2 | Vision model with structured JSON output | Pending |
-| 3 | Tool-assisted self-verifying AI agent | Pending |
+| 2 | Vision model with structured JSON output | Completed |
+| 3 | Tool-assisted self-verifying AI agent | Completed |
 | 4 | Independent critic and human review | Pending |
 | 5 | ParseBench table extraction benchmark | Planned (Optional) |
 

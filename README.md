@@ -76,27 +76,49 @@ Under identical revised normalization rules, Level 2 achieves 90% F1 and Level 3
 
 ## Key Observations
 
-The initial OCR baseline achieved an F1 score of 30.24%. Revised normalization accounted for differences in currency prefixes, punctuation, date formats and company registration numbers.
-
-Company and address extraction remain challenging due to variations in receipt layout, OCR noise and the limitations of rule-based extraction.
+- Level 1 achieved an initial F1 score of 30.24%, which increased to 36.17% after normalization and 41.49% with relaxed matching.
+- Level 2 achieved an exact-match F1 score of 83% using Gemini's vision-based extraction.
+- Level 3 achieved a normalized exact-match F1 score of 91%, with 182 out of 200 fields correctly extracted.
+- Under identical revised normalization rules, Level 2 achieved 90% F1 and Level 3 achieved 91% F1.
+- Level 3 achieved 100% accuracy in date and total extraction, while company and address extraction achieved 82% each.
+- Autonomous tool selection allows the agent to perform OCR, image cropping, rotation, date normalization and field validation.
+- Step-wise agent tracing records AI inputs, responses, tool arguments, tool results and model-generated decision justifications.
+- Decision recording improves interpretability but introduces additional API calls and processing overhead.
 
 ## Evaluation Criteria
 
-- Field-level extraction accuracy and F1 score
+- Field-level extraction accuracy
+- Precision, Recall and F1 Score
 - External API calls per page
 - Processing time per page
-- Human review rate
-- Error detection precision
+- Autonomous tool usage
+- Decision trace completeness
+- Human review rate (Level 4)
+- Error detection precision (Level 4)
 - Failure case analysis
 
 ## Reproducibility
 
-The same receipt selection, ground-truth annotations and evaluation methodology will be used across all applicable implementation levels.
+The same 50 SROIE receipts and ground-truth annotations are used across all completed implementation levels.
 
-API credentials will be stored using notebook secrets and will not be committed to the repository.
+Evaluation normalization was revised during Level 3. Comparisons under identical normalization rules are reported separately to ensure consistency.
+
+Ground-truth annotations are used exclusively for offline evaluation and are not accessible to the extraction agent.
+
+API credentials are stored using Google Colab Secrets and are not committed to the repository.
+
+The decision-tracing experiment is evaluated separately from the original Level 3 benchmark.
 
 ## Project Status
 
-Currently developing Level 2: Vision-Based Document Extraction.
+- [x] Level 1: Traditional OCR and Rule-Based Extraction
+- [x] Level 2: Vision-Based Document Extraction
+- [x] Level 3: Self-Verifying Agentic Document Extraction
+- [x] Step-wise Agent Tracing
+- [x] Structured Decision Justification
+- [ ] Level 4: Critic Agent and Human-in-the-Loop Verification
+- [ ] Level 5: Extended Benchmark Evaluation (Optional)
 
-The objective is to determine whether agentic self-correction improves extraction reliability sufficiently to justify additional computational overhead.
+The next stage focuses on independent verification through a critic agent, uncertainty detection and human review.
+
+The objective is to determine whether agentic self-correction and independent verification improve extraction reliability sufficiently to justify additional computational overhead.
